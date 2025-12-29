@@ -1,0 +1,6 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#003366" />
+  <circle cx="400" cy="300" r="200" fill="#0055AA" />
+  <path d="M400 100 L450 200 L550 200 L475 250 L500 350 L400 300 L300 350 L325 250 L250 200 L350 200 Z" fill="#FFD700" />
+  <text x="400" y="380" font-family="Arial" font-size="20" fill="white" text-anchor="middle">T20 World Cup Victory</text>
+</svg>

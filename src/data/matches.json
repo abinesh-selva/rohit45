@@ -1,0 +1,222 @@
+[
+    {
+        "id": "t20i-wc-2024-final",
+        "date": "2024-06-29",
+        "format": "T20I",
+        "match": "India vs South Africa",
+        "venue": "Barbados",
+        "result": "India won by 7 runs",
+        "score": "IND 176/7 | SA 169/8",
+        "rohitPerformance": "9 (5) - Captain",
+        "highlight": "T20 World Cup Victory"
+    },
+    {
+        "id": "odi-wc-2023-final",
+        "date": "2023-11-19",
+        "format": "ODI",
+        "match": "India vs Australia",
+        "venue": "Ahmedabad",
+        "result": "Australia won by 6 wickets",
+        "score": "IND 240/10 | AUS 241/4",
+        "rohitPerformance": "47 (31)",
+        "highlight": "Explosive start in Final"
+    },
+    {
+        "id": "odi-wc-2023-pak",
+        "date": "2023-10-14",
+        "format": "ODI",
+        "match": "India vs Pakistan",
+        "venue": "Ahmedabad",
+        "result": "India won by 7 wickets",
+        "score": "PAK 191 | IND 192/3",
+        "rohitPerformance": "86 (63)",
+        "highlight": "Player of the Match"
+    },
+    {
+        "id": "test-eng-2024",
+        "date": "2024-02-15",
+        "format": "Test",
+        "match": "India vs England (3rd Test)",
+        "venue": "Rajkot",
+        "result": "India won by 434 runs",
+        "score": "IND 445 & 430/4d | ENG 319 & 122",
+        "rohitPerformance": "131 (196) & 19 (28)",
+        "highlight": "Centurion Captain"
+    },
+    {
+        "id": "odi-264",
+        "date": "2014-11-13",
+        "format": "ODI",
+        "match": "India vs Sri Lanka",
+        "venue": "Kolkata",
+        "result": "India won by 153 runs",
+        "score": "IND 404/5",
+        "rohitPerformance": "264 (173)",
+        "highlight": "World Record Score"
+    },
+    {
+        "id": "odi-209",
+        "date": "2013-11-02",
+        "format": "ODI",
+        "match": "India vs Australia",
+        "venue": "Bengaluru",
+        "result": "India won by 57 runs",
+        "score": "IND 383/6",
+        "rohitPerformance": "209 (158)",
+        "highlight": "First Double Century"
+    },
+    {
+        "id": "odi-208",
+        "date": "2017-12-13",
+        "format": "ODI",
+        "match": "India vs Sri Lanka",
+        "venue": "Mohali",
+        "result": "India won by 141 runs",
+        "score": "IND 392/4",
+        "rohitPerformance": "208* (153)",
+        "highlight": "Third Double Century"
+    },
+    {
+        "id": "ipl-2019-final",
+        "date": "2019-05-12",
+        "format": "IPL",
+        "match": "MI vs CSK",
+        "venue": "Hyderabad",
+        "result": "MI won by 1 run",
+        "score": "MI 149/8 | CSK 148/7",
+        "rohitPerformance": "15 (14) - Captain",
+        "highlight": "4th IPL Title"
+    },
+    {
+        "id": "ipl-2020-final",
+        "date": "2020-11-10",
+        "format": "IPL",
+        "match": "MI vs DC",
+        "venue": "Dubai",
+        "result": "MI won by 5 wickets",
+        "score": "DC 156/7 | MI 157/5",
+        "rohitPerformance": "68 (51) - Captain",
+        "highlight": "5th IPL Title & POTM"
+    },
+    {
+        "id": "wc-2019-pak",
+        "date": "2019-06-16",
+        "format": "ODI",
+        "match": "India vs Pakistan",
+        "venue": "Manchester",
+        "result": "India won by 89 runs (D/L)",
+        "score": "IND 336/5 | PAK 212/6",
+        "rohitPerformance": "140 (113)",
+        "highlight": "World Cup Century"
+    },
+    {
+        "id": "wc-2019-sa",
+        "date": "2019-06-05",
+        "format": "ODI",
+        "match": "India vs South Africa",
+        "venue": "Southampton",
+        "result": "India won by 6 wickets",
+        "score": "SA 227/9 | IND 230/4",
+        "rohitPerformance": "122* (144)",
+        "highlight": "World Cup Century"
+    },
+    {
+        "id": "test-debut-2013",
+        "date": "2013-11-06",
+        "format": "Test",
+        "match": "India vs West Indies",
+        "venue": "Kolkata",
+        "result": "India won by an innings & 51 runs",
+        "score": "WI 234 & 168 | IND 453",
+        "rohitPerformance": "177 (301)",
+        "highlight": "Century on Test Debut"
+    },
+    {
+        "id": "t20-35",
+        "date": "2017-12-22",
+        "format": "T20I",
+        "match": "India vs Sri Lanka",
+        "venue": "Indore",
+        "result": "India won by 88 runs",
+        "score": "IND 260/5",
+        "rohitPerformance": "118 (43)",
+        "highlight": "Fastest T20I Century"
+    },
+    {
+        "id": "test-oval-127",
+        "date": "2021-09-02",
+        "format": "Test",
+        "match": "India vs England",
+        "venue": "The Oval",
+        "result": "India won by 157 runs",
+        "score": "IND 191 & 466 | ENG 290 & 210",
+        "rohitPerformance": "11 (27) & 127 (256)",
+        "highlight": "First Overseas Test 100"
+    },
+    {
+        "id": "nidahas-final",
+        "date": "2018-03-18",
+        "format": "T20I",
+        "match": "India vs Bangladesh",
+        "venue": "Colombo",
+        "result": "India won by 4 wickets",
+        "score": "BAN 166/8 | IND 168/6",
+        "rohitPerformance": "56 (42) - Captain",
+        "highlight": "Nidahas Trophy Win"
+    },
+    {
+        "id": "ipl-hattrick",
+        "date": "2009-05-06",
+        "format": "IPL",
+        "match": "Deccan Chargers vs Mumbai Indians",
+        "venue": "Centurion",
+        "result": "DC won by 19 runs",
+        "score": "DC 145/6 | MI 126/8",
+        "rohitPerformance": "38 (36) & 4/6",
+        "highlight": "IPL Hat-trick"
+    },
+    {
+        "id": "odi-debut",
+        "date": "2007-06-23",
+        "format": "ODI",
+        "match": "India vs Ireland",
+        "venue": "Belfast",
+        "result": "India won by 9 wickets",
+        "score": "IRE 193 | IND 196/1",
+        "rohitPerformance": "Did not bat",
+        "highlight": "ODI Debut"
+    },
+    {
+        "id": "t20i-debut",
+        "date": "2007-09-19",
+        "format": "T20I",
+        "match": "India vs England",
+        "venue": "Durban",
+        "result": "India won by 18 runs",
+        "score": "IND 218/4 | ENG 200/6",
+        "rohitPerformance": "Did not bat",
+        "highlight": "T20I Debut"
+    },
+    {
+        "id": "t20-wc-2007-final",
+        "date": "2007-09-24",
+        "format": "T20I",
+        "match": "India vs Pakistan",
+        "venue": "Johannesburg",
+        "result": "India won by 5 runs",
+        "score": "IND 157/5 | PAK 152/10",
+        "rohitPerformance": "30* (16)",
+        "highlight": "T20 World Cup Winner"
+    },
+    {
+        "id": "cb-series-final",
+        "date": "2008-03-02",
+        "format": "ODI",
+        "match": "India vs Australia",
+        "venue": "Sydney",
+        "result": "India won by 6 wickets",
+        "score": "AUS 239/8 | IND 242/4",
+        "rohitPerformance": "66 (87)",
+        "highlight": "CB Series Final Win"
+    }
+]

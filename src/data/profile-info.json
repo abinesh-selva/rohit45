@@ -1,0 +1,168 @@
+{
+    "personalInfo": {
+        "fullName": "Rohit Gurunath Sharma",
+        "born": "April 30, 1987",
+        "birthPlace": "Nagpur, Maharashtra",
+        "age": "37 years",
+        "nicknames": "Hitman, Ro",
+        "battingStyle": "Right-hand bat",
+        "bowlingStyle": "Right-arm offbreak",
+        "playingRole": "Opening Batter",
+        "majorTeams": [
+            "India",
+            "Deccan Chargers",
+            "Mumbai Indians",
+            "India A",
+            "India Blue",
+            "India Green",
+            "India U19",
+            "Mumbai",
+            "Indians"
+        ],
+        "height": "1.7 m",
+        "education": "Swami Vivekanand International School"
+    },
+    "careerSpan": {
+        "test": {
+            "debut": "vs West Indies at Kolkata - Nov 06, 2013",
+            "last": "vs Australia at Melbourne - Dec 26, 2024"
+        },
+        "odi": {
+            "debut": "vs Ireland at Belfast - Jun 23, 2007",
+            "last": "vs South Africa at Visakhapatnam - Dec 06, 2025"
+        },
+        "t20i": {
+            "debut": "vs England at Durban - Sep 19, 2007",
+            "last": "vs South Africa at Bridgetown - Jun 29, 2024"
+        },
+        "fc": {
+            "debut": "India A vs NZ A at Darwin - Jul 11, 2006",
+            "last": "Mumbai vs UP at Mumbai - Nov 07-10, 2015"
+        },
+        "listA": {
+            "debut": "Central Zone vs West Zone at Gwalior - Feb 25, 2006",
+            "last": "Mumbai vs Hyderabad at Bangalore - Oct 17, 2018"
+        }
+    },
+    "extendedStats": {
+        "batting": [
+            {
+                "format": "First Class",
+                "matches": 129,
+                "innings": 204,
+                "runs": 9318,
+                "avg": 49.04,
+                "sr": 59.8,
+                "hs": "309*",
+                "100s": 29,
+                "50s": 38
+            },
+            {
+                "format": "List A",
+                "matches": 340,
+                "innings": 331,
+                "runs": 13250,
+                "avg": 47.90,
+                "sr": 94.5,
+                "hs": "264",
+                "100s": 38,
+                "50s": 70
+            }
+        ]
+    },
+    "bio": {
+        "summary": "Rohit Sharma is one of the most elegant and destructive batters of his generation. Starting as a middle-order prodigy, he redefined his career as an opener, becoming the only player to score three double-centuries in ODIs. Known for his lazy elegance and ability to accelerate effortlessly, he has led Mumbai Indians to five IPL titles and captained India to victory in the 2024 T20 World Cup.",
+        "debuts": {
+            "test": "vs West Indies at Eden Gardens, Nov 06, 2013",
+            "odi": "vs Ireland at Civil Service Cricket Club, Jun 23, 2007",
+            "t20i": "vs England at Kingsmead, Sep 19, 2007",
+            "ipl": "vs Kolkata Knight Riders at Eden Gardens, Apr 20, 2008"
+        }
+    },
+    "latestStats": {
+        "batting": [
+            {
+                "format": "Tests",
+                "matches": 65,
+                "innings": 111,
+                "runs": 4337,
+                "avg": 40.91,
+                "sr": 56.40,
+                "hs": 212,
+                "100s": 12,
+                "50s": 18
+            },
+            {
+                "format": "ODIs",
+                "matches": 270,
+                "innings": 262,
+                "runs": 11500,
+                "avg": 49.18,
+                "sr": 93.20,
+                "hs": 264,
+                "100s": 33,
+                "50s": 57
+            },
+            {
+                "format": "T20Is",
+                "matches": 159,
+                "innings": 151,
+                "runs": 4231,
+                "avg": 32.05,
+                "sr": 140.89,
+                "hs": "121*",
+                "100s": 5,
+                "50s": 32
+            },
+            {
+                "format": "IPL",
+                "matches": 257,
+                "innings": 252,
+                "runs": 6628,
+                "avg": 29.72,
+                "sr": 131.14,
+                "hs": "109*",
+                "100s": 2,
+                "50s": 43
+            }
+        ],
+        "bowling": [
+            {
+                "format": "Tests",
+                "matches": 65,
+                "innings": 16,
+                "wickets": 2,
+                "best": "1/26",
+                "avg": 112.00,
+                "econ": 3.52
+            },
+            {
+                "format": "ODIs",
+                "matches": 270,
+                "innings": 38,
+                "wickets": 8,
+                "best": "2/27",
+                "avg": 64.37,
+                "econ": 5.23
+            },
+            {
+                "format": "T20Is",
+                "matches": 159,
+                "innings": 9,
+                "wickets": 1,
+                "best": "1/22",
+                "avg": 113.00,
+                "econ": 8.76
+            },
+            {
+                "format": "IPL",
+                "matches": 257,
+                "innings": 32,
+                "wickets": 15,
+                "best": "4/6",
+                "avg": 30.26,
+                "econ": 7.99
+            }
+        ]
+    }
+}

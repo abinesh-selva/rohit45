@@ -1,0 +1,80 @@
+{
+    "name": "Rohit Sharma",
+    "country": "India",
+    "dateOfBirth": "1987-04-30",
+    "role": "Batter",
+    "overall": {
+        "matches": 485,
+        "runs": 19234,
+        "centuries": 48,
+        "fifties": 105
+    },
+    "formats": {
+        "test": {
+            "matches": 65,
+            "innings": 111,
+            "runs": 4337,
+            "average": 40.91,
+            "strikeRate": 56.40,
+            "highestScore": 212,
+            "centuries": 12,
+            "fifties": 18,
+            "fours": 450,
+            "sixes": 90,
+            "wickets": 2,
+            "bestBowling": "1/26",
+            "economy": 3.52,
+            "bowlingAverage": 112.00
+        },
+        "odi": {
+            "matches": 270,
+            "innings": 262,
+            "runs": 11500,
+            "average": 49.18,
+            "strikeRate": 93.20,
+            "highestScore": 264,
+            "centuries": 33,
+            "fifties": 57,
+            "fours": 1020,
+            "sixes": 340,
+            "wickets": 8,
+            "bestBowling": "2/27",
+            "economy": 5.23,
+            "bowlingAverage": 64.37
+        },
+        "t20i": {
+            "matches": 159,
+            "innings": 151,
+            "runs": 4231,
+            "average": 32.05,
+            "strikeRate": 140.89,
+            "highestScore": "121*",
+            "centuries": 5,
+            "fifties": 32,
+            "fours": 383,
+            "sixes": 205,
+            "wickets": 1,
+            "bestBowling": "1/22",
+            "economy": 8.76,
+            "bowlingAverage": 113.00
+        },
+        "ipl": {
+            "matches": 257,
+            "innings": 252,
+            "runs": 6628,
+            "average": 29.72,
+            "strikeRate": 131.14,
+            "highestScore": "109*",
+            "centuries": 2,
+            "fifties": 43,
+            "fours": 599,
+            "sixes": 280,
+            "wickets": 15,
+            "bestBowling": "4/6",
+            "economy": 7.99,
+            "bowlingAverage": 30.26
+        }
+    },
+    "lastUpdated": "2025-12-29T12:00:00Z",
+    "source": "Fallback Cache"
+}

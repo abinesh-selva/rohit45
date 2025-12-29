@@ -1,0 +1,7 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#E6E6FA" />
+  <path d="M400 350 L450 150 L350 150 Z" fill="#003366" />
+  <circle cx="400" cy="120" r="30" fill="#FFD700" />
+  <rect x="390" y="150" width="20" height="100" fill="#8B4513" transform="rotate(-45 400 200)" />
+  <text x="750" y="380" font-family="Arial" font-size="20" fill="#003366" text-anchor="end">The Hitman</text>
+</svg>

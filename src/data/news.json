@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "title": "Rohit Sharma led India to 2024 T20 World Cup Glory",
+        "date": "June 30, 2024",
+        "summary": "In a historic final, Rohit Sharma captained Team India to their second T20 World Cup title, defeating South Africa in a thriller.",
+        "content": "Barbados witnessed history as Rohit Sharma led India to a T20 World Cup title after 17 years. In a match that swung like a pendulum, India held their nerve to defeat South Africa by 7 runs. Rohit Sharma played a crucial role throughout the tournament, setting the template with aggressive starts. 'This was my last game as well,' he said, bowing out of the format as a champion. The victory parade in Mumbai was a testament to the team's achievement, with millions flooding Marine Drive to welcome the heroes.",
+        "category": "Match Report",
+        "image": "/images/trophy_celebration.svg"
+    },
+    {
+        "id": 2,
+        "title": "Hitman retires from T20 Internationals on a high",
+        "date": "June 30, 2024",
+        "summary": "Following the World Cup victory, Rohit Sharma announced his retirement from T20Is, finishing as the format's leading run-scorer.",
+        "content": "It was the perfect fairytale ending. Moments after lifting the T20 World Cup trophy, Indian captain Rohit Sharma announced his retirement from T20 Internationals. 'There is no better time to say goodbye to this format,' he stated in the post-match press conference. Rohit finishes as the leading run-scorer in T20Is with over 4000 runs and 5 centuries, leaving behind a legacy of selfless, high-intent batting that transformed India's white-ball approach.",
+        "category": "Announcement",
+        "image": "/images/batting_silhouette.svg"
+    },
+    {
+        "id": 3,
+        "title": "Rohit Sharma becomes the most capped T20I player",
+        "date": "January 14, 2024",
+        "summary": "The Indian captain added another feather to his cap by becoming the first male cricketer to play 150 T20 Internationals.",
+        "content": "Longevity and consistency have been the hallmarks of Rohit Sharma's career. In the series against Afghanistan, he became the first male cricketer to feature in 150 T20 Internationals. This milestone highlights his fitness and enduring relevance in the shortest format, where he has evolved from a middle-order anchor to a destructive opening powerhouse.",
+        "category": "Milestone",
+        "image": "/images/stadium_night.svg"
+    },
+    {
+        "id": 4,
+        "title": "IPL 2024: A season of resurgence for the Opener",
+        "date": "May 20, 2024",
+        "summary": "Rohit showed glimpses of his vintage self in IPL 2024, scoring a century and consistently providing explosive starts.",
+        "content": "The 2024 IPL season saw Rohit Sharma batting with freedom. Unburdened by captaincy duties for Mumbai Indians, he unleashed his attacking game, scoring a magnificent century against CSK at the Wankhede. His strike rate in the powerplay was among the best in the league, proving that the Hitman still has plenty of firepower left in the tank.",
+        "category": "IPL",
+        "image": "/images/batting_silhouette.svg"
+    },
+    {
+        "id": 5,
+        "title": "Preparing for the Champions Trophy 2025",
+        "date": "December 15, 2024",
+        "summary": "Rohit Sharma begins intense training as India looks to defend their reputation in the upcoming Champions Trophy.",
+        "content": "With the 2025 Champions Trophy on the horizon, captain Rohit Sharma has hit the nets. Reports suggest a rigorous training camp focused on adapting to ODI conditions after a heavy diet of T20 cricket. 'The 50-over format demands a different rhythm,' Rohit noted. India will be looking to add another major ICC silverware to their cabinet under his leadership.",
+        "category": "Upcoming",
+        "image": "/images/stadium_night.svg"
+    }
+]
